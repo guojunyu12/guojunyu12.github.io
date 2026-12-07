@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../../cases/robi-ai.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Robi AI Pixel-Art Game Generation｜Junyu Guo</title>
+  <meta name="description" content="Connected Codex and Godot in a Mac demo that turns a natural-language request into a playable game.">
+  <link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/cases/robi-ai.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="../../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="Back to home"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a class="on" data-home href="../index.html#projects">Projects</a><a data-home href="../index.html#works">Work</a><a data-home href="../index.html#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../../cases/robi-ai.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+  <a class="top-cta" data-home href="../index.html#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+  <h1>Robi AI Pixel-Art Game Generation</h1>
+  <p><a class="cv" href="https://github.com/guojunyu12/Robi-AI" target="_blank" rel="noopener noreferrer">View the Robi AI source <span aria-hidden="true">↗</span></a></p>
+  <dl class="meta"><div><dt>Organization</dt><dd>Personal project</dd></div><div><dt>Role</dt><dd>Independent designer and developer</dd></div><div><dt>Dates</dt><dd>2026.03 – 2026.06</dd></div></dl>
+  <section>
+    <h2>Background</h2>
+    <p>Robi AI could already generate a game project from a sentence. A generated project still had to be playable and meet the requested gameplay goal.</p>
+    <p>Build a demonstrable Mac workflow for pixel-art platformers and puzzles, from generation through checking, repair and playtesting.</p>
+  </section>
+  <section>
+    <h2>Product decisions</h2>
+    <h3>Define a testable genre</h3><p>I extended Robi AI’s existing game-generation capability for pixel-art platformers and puzzles. The plan specified a genre and mechanic so production and playtesting used the same goal.</p>
+    <h3>Include playtesting in the handoff</h3><p>Codex handled the request and Godot supplied the play environment. Five roles covered routing, planning, implementation, checking and icon generation. A scripted playtest checked controls and the requested mechanic.</p>
+    <h3>Bound the repair loop</h3><p>A failed acceptance check triggered up to three repair rounds, with controls and the mechanic checked again. The personal project demonstrated the request-to-playtest path on a Mac; the public repository includes local workbench instructions.</p>
+  </section>
+  <section>
+    <h2>Validation and outcomes</h2>
+    <figure class="fig"><div class="ch"><div class="ch-stats"><div><b>2</b><span>game genres</span></div><div><b>5</b><span>agent roles</span></div><div><b>3</b><span>maximum repair rounds</span></div></div></div></figure>
+    <figure class="fig"><div class="ch"><p class="ch-t">Mac demo</p><div class="ch-flow"><span class="node">Request</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Generate project</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Playtest</span></div></div></figure>
+    <ul><li>Completed a Mac demo from a written request through project generation to an actual playtest.</li><li>Established two acceptance checks, operability and fit to the requested mechanic, plus a stopping condition for repairs.</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+</main>
+<script src="../../shared/project-case.js"></script>
+</body>
+</html>

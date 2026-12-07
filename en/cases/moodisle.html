@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../../cases/moodisle.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Moodisle · AI Article Illustration and Sticker Creation｜Junyu Guo</title>
+  <meta name="description" content="Retrieves candidate images, then uses Qwen to recommend an illustration and insertion point from up to 100 candidates.">
+  <link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/cases/moodisle.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="../../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="Back to home"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a class="on" data-home href="../index.html#projects">Projects</a><a data-home href="../index.html#works">Work</a><a data-home href="../index.html#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../../cases/moodisle.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+  <a class="top-cta" data-home href="../index.html#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+  <h1>Moodisle · AI Article Illustration and Sticker Creation</h1>
+  <p><a class="cv" href="https://gjy004.icu/" target="_blank" rel="noopener noreferrer">Open Moodisle <span aria-hidden="true">↗</span></a></p>
+  <dl class="meta"><div><dt>Organization</dt><dd>Personal project</dd></div><div><dt>Role</dt><dd>Independent designer and developer</dd></div><div><dt>Dates</dt><dd>2026.08 – Present</dd></div></dl>
+  <section>
+    <h2>Background</h2>
+    <p>After writing an article, creators still had to search for assets, match images to paragraphs and move the result back into the editor.</p>
+    <p>Bring asset search, paragraph illustration, sticker creation and export into one workspace, with final control left to the creator.</p>
+  </section>
+  <section>
+    <h2>Product decisions</h2>
+    <h3>Retrieve first, then decide where an image belongs</h3><p>Search uses characters, emotions, synonyms and combined filters. The retrieval stage narrows the pool to at most 100 assets. Qwen then matches images to paragraphs and suggests insertion points. Creators can adjust the result in the paragraph editor.</p>
+    <h3>Return sticker creations to the asset library</h3><p>Templates reuse an existing style, while Alibaba Cloud Model Studio provides the AI generation route. Creators can save assets to a private library, file them by theme and retrieve them for another article.</p>
+    <h3>Keep verification before publication</h3><p>The editor checks repeated material and image placement and supports manual corrections and generation retries. Finished content can be exported as Markdown, copied to the WeChat Official Accounts editor or downloaded as image cards.</p>
+  </section>
+  <section>
+    <h2>Validation and outcomes</h2>
+    <figure class="fig"><div class="ch"><div class="ch-stats"><div><b>100</b><span>maximum candidate assets</span></div><div><b>2</b><span>sticker creation paths</span></div></div></div></figure>
+    <figure class="fig"><div class="ch"><p class="ch-t">Article illustration</p><div class="ch-flow"><span class="node">Retrieve</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Match meaning</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Place</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Adjust</span></div></div></figure>
+    <ul><li>Independently designed and developed a publicly accessible article-illustration and sticker workspace.</li><li>The editor supports Markdown export, copying to the WeChat Official Accounts editor and downloading image cards.</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+</main>
+<script src="../../shared/project-case.js"></script>
+</body>
+</html>

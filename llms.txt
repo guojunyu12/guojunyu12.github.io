@@ -1,0 +1,14 @@
+# 郭峻宇 · Junyu Guo
+
+> 北京央广时代 AI 产品经理，负责广告成片整改和企业 RAG 知识中台。此前在北京德风新征程任 Java 开发工程师。以下作品包括公司项目和个人实践。
+
+- [中文作品集](/) · [English portfolio](/en/)
+- [个人简历](/resume.html) · [Résumé](/en/resume.html)
+- [短视频广告成片整改 Agent](/cases/ad-review-agent.html)
+- [知枢企业 RAG 知识中台](/cases/zhishu-rag.html)
+- [老挝农产品 B2B 电商平台](/cases/lao-b2b.html)
+- [梗屿 Moodisle](/cases/moodisle.html) · [在线产品](https://gjy004.icu/)
+- [健身 Personal Agent](/cases/fitness-agent.html) · [项目仓库](https://github.com/guojunyu12/Personal-Agent)
+- [Robi AI 像素风游戏生成](/cases/robi-ai.html) · [项目仓库](https://github.com/guojunyu12/Robi-AI)
+- [GEO Automation Skill Pack](https://github.com/guojunyu12/GEO-Automation-Skill-Pack)
+- [GitHub 主页](https://github.com/guojunyu12)

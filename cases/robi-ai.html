@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN" data-lang-page="zh" data-alt="../en/cases/robi-ai.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Robi AI 像素风游戏生成｜郭峻宇</title>
+  <meta name="description" content="用 Codex 和 Godot 串起一句话到试玩的路径，在 Mac 上完成演示。">
+  <link rel="alternate" hreflang="en" href="https://guojunyu12.github.io/en/cases/robi-ai.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="回到首页"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="页面导航"><a class="on" data-home href="../index.html#projects">项目</a><a data-home href="../index.html#works">作品</a><a data-home href="../index.html#exp-sec">经历</a></nav>
+  <a class="lang-t" href="../en/cases/robi-ai.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+  <a class="top-cta" data-home href="../index.html#apply">联系我<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>返回项目列表</a>
+  <h1>Robi AI 像素风游戏生成</h1>
+  <p><a class="cv" href="https://github.com/guojunyu12/Robi-AI" target="_blank" rel="noopener noreferrer">查看 Robi AI 源代码 <span aria-hidden="true">↗</span></a></p>
+  <dl class="meta"><div><dt>归属</dt><dd>个人项目</dd></div><div><dt>角色</dt><dd>独立设计与开发</dd></div><div><dt>时间</dt><dd>2026.03 – 2026.06</dd></div></dl>
+  <section>
+    <h2>项目背景</h2>
+    <p>Robi AI 已经能从一句话生成游戏工程。对玩家来说，交付一个工程和交付一个能操作、符合玩法目标的游戏是两道验收题。</p>
+    <p>选定平台跳跃、解谜两类像素风玩法，把生成、检查、返修和试玩组织成能在 Mac 演示的流程。</p>
+  </section>
+  <section>
+    <h2>方案与取舍</h2>
+    <h3>先给游戏类型定范围</h3><p>我基于 Robi AI 原有的一句话生成游戏工程能力，针对平台跳跃和解谜做像素风二次开发。规划先说明游戏类型与具体玩法，供制作和试玩共同使用。</p>
+    <h3>把试玩放进交接流程</h3><p>Codex 接收需求，Godot 提供试玩环境。五类角色负责路由、规划、制作、检查和图标生成；检查时用脚本实际操作游戏，判断控制是否可用、玩法是否符合需求。</p>
+    <h3>给返修设上限</h3><p>验收未通过时最多返修三轮，再检查操作和玩法目标。个人项目在 Mac 上跑通了从自然语言输入、工程生成到实际试玩的演示，公开仓库也提供本地工作台的运行说明。</p>
+  </section>
+  <section>
+    <h2>验证与成果</h2>
+    <figure class="fig"><div class="ch"><div class="ch-stats"><div><b>2</b><span>玩法类型</span></div><div><b>5</b><span>Agent 分工</span></div><div><b>3</b><span>返修轮数上限</span></div></div></div></figure>
+    <figure class="fig"><div class="ch"><p class="ch-t">Mac 演示路径</p><div class="ch-flow"><span class="node">自然语言需求</span><i class="op arrow" aria-hidden="true">→</i><span class="node">生成工程</span><i class="op arrow" aria-hidden="true">→</i><span class="node">实际试玩</span></div></div></figure>
+    <ul><li>在 Mac 上完成从需求输入、工程生成到实际试玩的演示路径。</li><li>建立可操作性与玩法目标符合度两项验收标准，给返修设定停止条件。</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>返回项目列表</a>
+</main>
+<script src="../shared/project-case.js"></script>
+</body>
+</html>

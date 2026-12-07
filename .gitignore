@@ -8,6 +8,3 @@ node_modules/
 .mcp.json
 .impeccable/review/
 .impeccable/mocks/
-
-# 旧版本地字体，页面已改用 Google Fonts
-assets/fonts/

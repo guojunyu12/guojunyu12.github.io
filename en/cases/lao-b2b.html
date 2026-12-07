@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../../cases/lao-b2b.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Lao Agricultural B2B Marketplace｜Junyu Guo</title>
+  <meta name="description" content="Built catalog settings, operator configuration and order details on an eight-person engineering team; optimized product queries and home-page caching.">
+  <link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/cases/lao-b2b.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="../../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="Back to home"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a class="on" data-home href="../index.html#projects">Projects</a><a data-home href="../index.html#works">Work</a><a data-home href="../index.html#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../../cases/lao-b2b.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+  <a class="top-cta" data-home href="../index.html#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+  <h1>Lao Agricultural B2B Marketplace</h1>
+
+  <dl class="meta"><div><dt>Organization</dt><dd>Beijing Defeng Xinzhengcheng</dd></div><div><dt>Role</dt><dd>Java Software Engineer</dd></div><div><dt>Dates</dt><dd>2022.10 – 2024.08</dd></div></dl>
+  <section>
+    <h2>Background</h2>
+    <p>The marketplace operator managed separate supplier and buyer tenants. A company could register in both roles. Suppliers needed onboarding and listing approval before selling.</p>
+    <p>Translate marketplace rules into schemas and APIs for operator settings, catalog queries and order details.</p>
+  </section>
+  <section>
+    <h2>Product decisions</h2>
+    <h3>Model both sides of the marketplace</h3><p>The operator is the main tenant and suppliers and buyers are subtenants. A business can register in both roles. During requirements review, I mapped the sequence from business approval to listing review and purchasing into schemas and APIs.</p>
+    <h3>Separate operator settings from product data</h3><p>I implemented category configuration, home-page content and operator-wide settings such as footer links, tax rates and addresses. These settings let operators maintain information shared across screens.</p>
+    <h3>Optimize frequently used reads</h3><p>I built the order-details view, optimized product-list queries and cached frequently accessed home-page data in Redis to reduce MySQL load. I supported frontend integration, testing and deployment.</p>
+  </section>
+  <section>
+    <h2>Validation and outcomes</h2>
+    <figure class="fig"><div class="ch"><p class="ch-t">Marketplace transaction</p><div class="ch-flow"><span class="node">Onboard</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Approve listing</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Publish listing</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Place order</span></div></div></figure>
+    <ul><li>Delivered the assigned APIs and database structures and worked with the team on integration, testing and deployment.</li><li>The service used Spring Cloud Alibaba, Nacos, MyBatis-Plus, MySQL and Redis.</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+</main>
+<script src="../../shared/project-case.js"></script>
+</body>
+</html>

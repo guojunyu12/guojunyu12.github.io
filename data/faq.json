@@ -1,0 +1,59 @@
+{
+  "description": "郭峻宇的个人作品集。公司项目包括短视频广告成片整改 Agent、知枢企业 RAG 知识中台和老挝农产品 B2B 平台；个人项目包括梗屿、健身 Personal Agent 和 Robi AI。",
+  "faq": [
+    {
+      "q": "你主要做哪类 AI 产品？",
+      "a": "我在北京央广时代做企业知识问答和短视频广告整改，负责梳理业务、设计工作流、调试模型方案，并和研发一起验收。之前做过近两年 Java 后端开发，参与过老挝农产品 B2B 平台的数据表和接口设计。"
+    },
+    {
+      "q": "被平台驳回的视频广告，具体怎样整改？",
+      "a": "先把驳回意见对齐到口播、字幕或画面里的时间码，再根据商品事实和镜头时长拟修改方案。运营确认文案和音画组合后才制作成片，交付前复检。工具在团队内部约有 20 名使用者，整改周期从约 2 天缩短到半天。"
+    },
+    {
+      "q": "知枢答错一个问题时，你怎么定位原因？",
+      "a": "我先看检索日志有没有找到正确资料。如果没找到，就查文档解析、切分和检索；如果找到了，再查模型怎样使用这段资料。知枢在自建常见问题评测集上回测通过率为 80%，常见问答平均响应时间在 8 秒以内。"
+    },
+    {
+      "q": "梗屿怎样为文章找配图？",
+      "a": "我把配图分为素材召回和语义匹配两步。系统可以从最多 100 张候选素材中推荐插图和段落位置，作者可以逐段调整，再导出 Markdown、复制到公众号编辑器或下载图文卡。"
+    },
+    {
+      "q": "哪些个人项目有公开代码？",
+      "a": "可以在 GitHub 查看健身 Personal-Agent 的工具调用与餐照确认、Robi-AI 的像素游戏生成流程，以及 GEO-Automation-Skill-Pack 的脚本和模板。"
+    },
+    {
+      "q": "如何查看简历或联系你？",
+      "a": "顶部的「简历」可以查看我的工作、项目和教育经历，也可以下载完整简历。我的邮箱是 guojunyu201909@163.com。"
+    }
+  ],
+  "en": {
+    "title": "Junyu Guo | AI Product Manager",
+    "description": "Junyu Guo’s AI product portfolio, featuring a video ad revision agent, Zhishu enterprise search, a B2B marketplace and personal projects including Moodisle, Fitness Personal Agent and Robi AI.",
+    "faq": [
+      {
+        "q": "What kinds of AI products do you work on?",
+        "a": "At Beijing Yangguang Shidai I work on enterprise knowledge search and video ad revision. I map the workflow, design the product, test model behavior and work with engineers on acceptance criteria. Before that I spent nearly two years in Java backend development, building data models and APIs for a Lao agricultural B2B marketplace."
+      },
+      {
+        "q": "What happens after an ad platform rejects a video?",
+        "a": "The workflow ties the rejection to a timestamp in the narration, captions or visuals. It proposes edits against verified product facts and the available shot duration. The operations team approves the script and shot choices before production, then reviews the final cut. About 20 people use the tool internally. Turnaround fell from about two days to half a day."
+      },
+      {
+        "q": "How do you diagnose a wrong answer in Zhishu?",
+        "a": "I check whether retrieval returned the right source. A missing passage points me back to parsing, chunking or retrieval. When the right passage is present, I look at how the model used it. Zhishu passed 80% of its in-house common-question evaluation set, with average response time at or below eight seconds for common queries."
+      },
+      {
+        "q": "How does Moodisle find illustrations for an article?",
+        "a": "It first retrieves candidate images, then uses semantic matching to recommend images and paragraph placements from up to 100 candidates. Writers can adjust the choices, export Markdown, copy the article to a WeChat editor or download an illustrated card."
+      },
+      {
+        "q": "Which personal projects have public repositories?",
+        "a": "GitHub has the Fitness Personal-Agent tools and meal-photo review flow, the Robi-AI pixel game workflow, and the scripts and templates in GEO-Automation-Skill-Pack."
+      },
+      {
+        "q": "Where can I find your résumé or get in touch?",
+        "a": "Open Résumé in the top navigation for my work history, projects, education and the downloadable résumé. My email address is guojunyu201909@163.com."
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../">
+<head>
+<meta charset="utf-8">
+<style>@view-transition{navigation:auto}</style>
+<script src="../shared/lang.js?v=1"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junyu Guo | AI Product Manager</title>
+<meta name="description" content="Junyu Guo’s AI product portfolio, featuring a video ad revision agent, Zhishu enterprise search, a B2B marketplace and personal projects including Moodisle, Fitness Personal Agent and Robi AI.">
+<link rel="canonical" href="https://guojunyu12.github.io/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/">
+<link rel="alternate" hreflang="en" href="https://guojunyu12.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://guojunyu12.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Junyu Guo | AI Product Manager">
+<meta property="og:description" content="Junyu Guo’s AI product portfolio, featuring a video ad revision agent, Zhishu enterprise search, a B2B marketplace and personal projects including Moodisle, Fitness Personal Agent and Robi AI.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"/en/","name":"Junyu Guo | AI Product Manager","description":"Junyu Guo’s AI product portfolio, featuring a video ad revision agent, Zhishu enterprise search, a B2B marketplace and personal projects including Moodisle, Fitness Personal Agent and Robi AI.","inLanguage":"en","mainEntity":{"@id":"/#junyu-guo"}},{"@type":"Person","@id":"/#junyu-guo","name":"Junyu Guo","alternateName":"郭峻宇","jobTitle":"AI Product Manager","email":"mailto:guojunyu201909@163.com","sameAs":["https://github.com/guojunyu12"],"image":"/assets/junyu-guo.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Neusoft Institute Guangdong"},"worksFor":{"@type":"Organization","name":"Beijing Yangguang Shidai"}},{"@type":"FAQPage","@id":"/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What kinds of AI products do you work on?","acceptedAnswer":{"@type":"Answer","text":"At Beijing Yangguang Shidai I work on enterprise knowledge search and video ad revision. I map the workflow, design the product, test model behavior and work with engineers on acceptance criteria. Before that I spent nearly two years in Java backend development, building data models and APIs for a Lao agricultural B2B marketplace."}},{"@type":"Question","name":"What happens after an ad platform rejects a video?","acceptedAnswer":{"@type":"Answer","text":"The workflow ties the rejection to a timestamp in the narration, captions or visuals. It proposes edits against verified product facts and the available shot duration. The operations team approves the script and shot choices before production, then reviews the final cut. About 20 people use the tool internally. Turnaround fell from about two days to half a day."}},{"@type":"Question","name":"How do you diagnose a wrong answer in Zhishu?","acceptedAnswer":{"@type":"Answer","text":"I check whether retrieval returned the right source. A missing passage points me back to parsing, chunking or retrieval. When the right passage is present, I look at how the model used it. Zhishu passed 80% of its in-house common-question evaluation set, with average response time at or below eight seconds for common queries."}},{"@type":"Question","name":"How does Moodisle find illustrations for an article?","acceptedAnswer":{"@type":"Answer","text":"It first retrieves candidate images, then uses semantic matching to recommend images and paragraph placements from up to 100 candidates. Writers can adjust the choices, export Markdown, copy the article to a WeChat editor or download an illustrated card."}},{"@type":"Question","name":"Which personal projects have public repositories?","acceptedAnswer":{"@type":"Answer","text":"GitHub has the Fitness Personal-Agent tools and meal-photo review flow, the Robi-AI pixel game workflow, and the scripts and templates in GEO-Automation-Skill-Pack."}},{"@type":"Question","name":"Where can I find your résumé or get in touch?","acceptedAnswer":{"@type":"Answer","text":"Open Résumé in the top navigation for my work history, projects, education and the downloadable résumé. My email address is guojunyu201909@163.com."}}]}]}</script>
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="../shared/base.css?v=33">
+<style>
+/* 版本 A：产品规格书。白底、墨黑、信号橙；参考 Kokonut UI：思源黑体 600 紧字距，等宽字体做编号和注释，细线网格；点阵坐标纸是招牌互动。 */
+@font-face{font-family:"SansSemi";src:url(../assets/fonts/noto-sans-sc-600.woff2?v=2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"JBMono";src:url(../assets/fonts/jetbrains-mono.woff2?v=3) format("woff2");font-weight:100 800;font-display:swap}
+:root{
+  --hl-line:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M1 6.8C18 3.6 38 8.2 58 5.6S88 4.2 99 6.4' fill='none' stroke='%23ff4f00' stroke-width='2.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  --bg:#fff; --fg:#09090b; --text:#3f3f46; --muted:#71717a; --line:#e4e4e7; --soft:#f5f5f4; --panel:#fff;
+  --accent:#ff4f00; --on-accent:#fff;
+  --font-d:"SansSemi","PingFang SC","Microsoft YaHei",sans-serif; --font-m:"JBMono",ui-monospace,Menlo,monospace;
+}
+.hero{position:relative;padding:40px 0 0;overflow:hidden}
+#grid{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:crosshair}
+.hero .wrap{position:relative;pointer-events:none}
+.hero .wrap a,.hero .wrap button,.hero .wrap .reach{pointer-events:auto}
+h1.name{font-family:var(--font-d);font-weight:600;font-size:clamp(56px,8.6vw,112px);line-height:1.02;letter-spacing:-.045em;color:var(--fg)}
+h1.name span{display:block;color:#a1a1aa}
+
+#idrow .avatar,#idrow .nm{display:none}
+#idrow{margin-top:28px}
+#idrow .reach{margin-left:0}
+.facts{margin-bottom:48px}
+#grid{-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.sec-h h2 .no,.wb-h .no{display:block;font-family:var(--font-m);font-size:12px;letter-spacing:0;color:var(--muted);font-weight:400;margin-bottom:10px}
+.wb-h{display:flex;align-items:baseline;justify-content:space-between;margin:8px 0 18px}
+.wb-h h2{font-family:var(--font-d);font-weight:600;font-size:40px;letter-spacing:-.02em}
+.wb-h p{color:var(--muted);font-size:15px}
+.sec-h h2{font-weight:600;font-size:40px;letter-spacing:-.02em}.pj-t,.out h3,.sheet h3,.page h3{font-family:var(--font-b);font-weight:500}
+.play .o-steps .ck{color:var(--accent)}
+.hist[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.pj-h[aria-expanded=true] .pj-x{color:var(--accent)}
+.plist{border-top-color:var(--fg)}
+:root{--dot:var(--accent)}
+/* 橙色只留给图表重点、选中态和吉祥物 */
+.mail.primary{background:var(--fg);border-color:var(--fg)}
+.mail.primary a{color:var(--bg)}
+.mail.primary .copy{color:color-mix(in srgb,var(--bg) 60%,transparent);border-left-color:color-mix(in srgb,var(--bg) 22%,transparent)}
+.o-id{color:var(--muted)}
+.sprog{background:var(--fg)}
+
+.shelf{--shelf:#0b0b0b}
+.sp-r{color:#ffb08a}
+</style>
+<link rel="stylesheet" href="/shared/github-projects.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Back to top"><img src="/assets/favicon.svg" alt="" width="30" height="30"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a href="/en/resume.html">Résumé</a><a href="#wb">Workbench</a><a href="#projects">Projects</a><a href="#works">Work</a><a href="#github">GitHub</a><a href="#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../" hreflang="zh-CN" lang="zh-CN" title="中文" aria-label="切换到中文">中</a>
+  <a class="theme-t" href="dark/" aria-label="Switch to dark version" title="Switch to dark version"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg></a>
+  <a class="top-cta" href="#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div></header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="grid" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="profile-head">
+      <h1 class="name"><a class="me-link" href="/en/resume.html">Junyu Guo</a><span>AI Product Manager</span></h1>
+      <img class="profile-portrait" src="/assets/junyu-guo.jpg" width="1280" height="1707" alt="Portrait of Junyu Guo">
+      <p class="lead" id="lead"></p>
+      <div class="id" id="idrow"></div>
+    </div>
+      <ul class="proofs" id="proofs"></ul>
+      <ul class="facts" id="facts"></ul>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="sec-h wb-sec" id="wb"><h2><span class="no">01</span>Workbench</h2></div>
+    <div class="studio" id="studio"></div>
+    <div id="sections"></div>
+<section class="sec faq" id="faq"><div class="sec-h"><h2>Frequently asked questions</h2></div><div class="fqs">
+  <details class="fq"><summary><h3>What kinds of AI products do you work on?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>At Beijing Yangguang Shidai I work on enterprise knowledge search and video ad revision. I map the workflow, design the product, test model behavior and work with engineers on acceptance criteria. Before that I spent nearly two years in Java backend development, building data models and APIs for a Lao agricultural B2B marketplace.</p></details>
+  <details class="fq"><summary><h3>What happens after an ad platform rejects a video?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>The workflow ties the rejection to a timestamp in the narration, captions or visuals. It proposes edits against verified product facts and the available shot duration. The operations team approves the script and shot choices before production, then reviews the final cut. About 20 people use the tool internally. Turnaround fell from about two days to half a day.</p></details>
+  <details class="fq"><summary><h3>How do you diagnose a wrong answer in Zhishu?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>I check whether retrieval returned the right source. A missing passage points me back to parsing, chunking or retrieval. When the right passage is present, I look at how the model used it. Zhishu passed 80% of its in-house common-question evaluation set, with average response time at or below eight seconds for common queries.</p></details>
+  <details class="fq"><summary><h3>How does Moodisle find illustrations for an article?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It first retrieves candidate images, then uses semantic matching to recommend images and paragraph placements from up to 100 candidates. Writers can adjust the choices, export Markdown, copy the article to a WeChat editor or download an illustrated card.</p></details>
+  <details class="fq"><summary><h3>Which personal projects have public repositories?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p><a href="#github">GitHub</a> has the Fitness Personal-Agent tools and meal-photo review flow, the Robi-AI pixel game workflow, and the scripts and templates in GEO-Automation-Skill-Pack.</p></details>
+  <details class="fq"><summary><h3>Where can I find your résumé or get in touch?</h3><svg class="fq-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Open Résumé in the top navigation for my work history, projects, education and the downloadable résumé. My email address is <a href="mailto:guojunyu201909@163.com">guojunyu201909@163.com</a>.</p></details>
+</div></section>
+  </div>
+</main>
+
+<script>window.BASE = '../';</script>
+<script src="../data/works.js?v=3"></script>
+<script src="../data/projects.js?v=15"></script>
+<script src="../data/en.js?v=8"></script>
+<script src="../shared/shell.js?v=21"></script>
+<script src="/shared/github-projects.js"></script>
+<script src="../shared/core.js?v=18"></script>
+<script src="../shared/extras.js?v=30"></script>
+<script src="../shared/motion.js?v=1"></script>
+<script src="../shared/hero-grid.js?v=2"></script>
+</body>
+</html>

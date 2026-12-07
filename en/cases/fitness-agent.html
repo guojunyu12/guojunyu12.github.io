@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../../cases/fitness-agent.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Fitness Personal Agent｜Junyu Guo</title>
+  <meta name="description" content="Built a fitness assistant with FastAPI and SQLite, defined 9 tools and added user confirmation before meal photos become food records.">
+  <link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/cases/fitness-agent.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="../../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="Back to home"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a class="on" data-home href="../index.html#projects">Projects</a><a data-home href="../index.html#works">Work</a><a data-home href="../index.html#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../../cases/fitness-agent.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+  <a class="top-cta" data-home href="../index.html#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+  <h1>Fitness Personal Agent</h1>
+  <p><a class="cv" href="https://github.com/guojunyu12/Personal-Agent" target="_blank" rel="noopener noreferrer">View the fitness assistant source <span aria-hidden="true">↗</span></a></p>
+  <dl class="meta"><div><dt>Organization</dt><dd>Personal project</dd></div><div><dt>Role</dt><dd>Independent designer and developer</dd></div><div><dt>Dates</dt><dd>2026.06 – 2026.10</dd></div></dl>
+  <section>
+    <h2>Background</h2>
+    <p>Training plans, meals, measurements and reminders lived in separate tools, making weekly reviews difficult.</p>
+    <p>Keep fitness records under one user identity and make changes traceable to their source and confirmation step.</p>
+  </section>
+  <section>
+    <h2>Product decisions</h2>
+    <h3>Keep meal-photo recognition in draft</h3><p>A photo can produce an incorrect ingredient or portion estimate. The vision model supplies candidates for user review. Only confirmation writes to the food log. Users can query records, log activity and review a week through natural language.</p>
+    <h3>Record a check-in only once</h3><p>Nine tools use JSON Schema for their parameters. The server supplies user identity, prevents repeat execution and records tool activity for audit. The main, vision and embedding model roles can be configured separately.</p>
+    <h3>Connect health records to a weekly review</h3><p>FastAPI and SQLite support training, food, measurements, meal photos, health data, knowledge, reminders and weekly reviews. CSV and JSON imports are deduplicated; reminders handle time zones, quiet hours and retries. The public repository is the fitness extension built on the upstream Personal-Agent project.</p>
+  </section>
+  <section>
+    <h2>Validation and outcomes</h2>
+    <figure class="fig"><div class="ch"><div class="ch-stats"><div><b>8</b><span>product modules</span></div><div><b>9</b><span>agent tools</span></div><div><b>7</b><span>health metric types</span></div></div></div></figure>
+    <figure class="fig"><div class="ch"><p class="ch-t">Food logging from a photo</p><div class="ch-flow"><span class="node">Upload</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Draft</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Review</span><i class="op arrow" aria-hidden="true">→</i><span class="node">Confirm</span></div></div></figure>
+    <ul><li>Implemented eight modules with FastAPI and SQLite and separated configuration for main, vision and embedding models.</li><li>Implemented CSV and JSON imports for weight, body fat, circumference, steps, heart rate, sleep and activity expenditure.</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+</main>
+<script src="../../shared/project-case.js"></script>
+</body>
+</html>

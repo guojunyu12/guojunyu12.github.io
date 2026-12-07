@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://guojunyu12.github.io/</loc>
-  </url>
+  <url><loc>https://guojunyu12.github.io/</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/ad-review-agent.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/fitness-agent.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/lao-b2b.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/moodisle.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/robi-ai.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/cases/zhishu-rag.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/ad-review-agent.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/fitness-agent.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/lao-b2b.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/moodisle.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/robi-ai.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/cases/zhishu-rag.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/en/resume.html</loc></url>
+  <url><loc>https://guojunyu12.github.io/resume.html</loc></url>
 </urlset>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-lang-page="en" data-alt="../../cases/zhishu-rag.html">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="../../shared/lang.js"></script>
+  <script>try { if (localStorage.getItem('resume-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (error) {}</script>
+  <title>Zhishu · Enterprise RAG Knowledge Platform｜Junyu Guo</title>
+  <meta name="description" content="Connected ingestion, retrieval, generation and evaluation. Common questions averaged within 8 seconds, and the in-house set of common questions recorded an 80% pass rate.">
+  <link rel="alternate" hreflang="zh-CN" href="https://guojunyu12.github.io/cases/zhishu-rag.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="../../shared/case.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" data-home href="../index.html" aria-label="Back to home"><img src="/assets/favicon.svg" alt="" width="28" height="28"></a><span class="sep" aria-hidden="true"></span>
+  <nav aria-label="Page navigation"><a class="on" data-home href="../index.html#projects">Projects</a><a data-home href="../index.html#works">Work</a><a data-home href="../index.html#exp-sec">Experience</a></nav>
+  <a class="lang-t" href="../../cases/zhishu-rag.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+  <a class="top-cta" data-home href="../index.html#apply">Contact<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></header>
+<main class="case wrap">
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+  <h1>Zhishu · Enterprise RAG Knowledge Platform</h1>
+
+  <dl class="meta"><div><dt>Organization</dt><dd>Beijing Yangguang Shidai</dd></div><div><dt>Role</dt><dd>AI Product Manager</dd></div><div><dt>Dates</dt><dd>2024.08 – 2026.03</dd></div></dl>
+  <section>
+    <h2>Background</h2>
+    <p>Enterprise knowledge was spread across documents, tables and scans. Teams needed to feed this material into Q&amp;A apps and inspect the retrieval and run logs behind an answer.</p>
+    <p>Let teams import sources, build knowledge apps and use logs and tests to distinguish retrieval failures from answer-generation issues.</p>
+  </section>
+  <section>
+    <h2>Product decisions</h2>
+    <h3>Match the app builder to its task</h3><p>Five modules cover creation, management, execution and monitoring. A simple app handles straightforward Q&amp;A. ChatFlow and agent apps use LangGraph for multi-step orchestration. Administrators, knowledge-base managers and ordinary users have distinct resource and operation permissions.</p>
+    <h3>Ingest scanned and digital sources</h3><p>The platform supports Word, PDF, Markdown, images and tables. Azure Document Intelligence parses scanned material, text-embedding-v3 creates embeddings and qwen-plus generates answers. OpenRouter provides a path to switch models.</p>
+    <h3>Use logs to locate the failing stage</h3><p>The team built an evaluation set of common questions. For a failed example, it checked whether the right material was retrieved. Missing material sent the issue to retrieval; a wrong answer from the right material sent it to generation. The team retested against the evaluation set.</p>
+  </section>
+  <section>
+    <h2>Validation and outcomes</h2>
+    <figure class="fig"><div class="ch"><div class="ch-stats"><div><b>≤8 s</b><span>average response time for common queries</span></div><div><b>5</b><span>product modules</span></div></div></div></figure>
+    <figure class="fig"><div class="ch"><div class="ch-meter"><span class="ch-k">In-house FAQ evaluation pass rate</span><span class="track"><span class="bar a" style="--v:0.8"></span></span><b>80%</b></div></div></figure>
+    <ul><li>Common knowledge queries averaged within 8 seconds. The in-house set of common questions recorded an 80% pass rate on retest.</li><li>Connected ingestion, embedding, retrieval and generation, logs and evaluation, and tested the five main user workflows.</li></ul>
+  </section>
+  <a class="back" data-home href="../index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+</main>
+<script src="../../shared/project-case.js"></script>
+</body>
+</html>
