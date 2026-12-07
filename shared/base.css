@@ -877,17 +877,18 @@ a.pj-h:hover .pj-x{transform:translate(2px,-2px);color:var(--fg)}
 .profile-head .id{grid-area:links}
 .profile-portrait{
   grid-area:portrait;align-self:center;
-  width:100%;height:auto;display:block;aspect-ratio:3/4;
-  object-fit:cover;border:1px solid var(--line);border-radius:8px;
+  display:block;width:100%;height:clamp(216px,23vw,312px);
+  object-fit:contain;
 }
 :lang(en) .profile-head h1.name{font-size:clamp(56px,7vw,102px)}
 :lang(en) .profile-head h1.name span{font-size:clamp(28px,3.25vw,48px);letter-spacing:-.025em;margin-top:.3em}
 @media(max-width:700px){
   .profile-head{
-    grid-template-columns:minmax(0,1fr) clamp(58px,16vw,95px);
+    grid-template-columns:minmax(0,1fr) clamp(62px,18vw,100px);
     grid-template-areas:"name portrait" "bio bio" "links links";
     column-gap:14px;
   }
+  .profile-portrait{height:clamp(116px,26vw,144px)}
   .hero .profile-head h1.name{font-size:clamp(38px,10.6vw,65px)}
   :lang(en) .hero .profile-head h1.name{font-size:clamp(35px,8.7vw,54px)}
   :lang(en) .hero .profile-head h1.name span{font-size:clamp(19px,4.4vw,28px)}
